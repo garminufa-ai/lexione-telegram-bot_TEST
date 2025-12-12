@@ -1,0 +1,8 @@
+# Telegram Bot
+aiogram>=3.4.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Environment
+python-dotenv>=1.0.0
